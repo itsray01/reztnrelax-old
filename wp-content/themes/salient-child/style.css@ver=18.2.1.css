@@ -1,0 +1,21 @@
+/*
+Theme Name: Salient Child Theme
+Description: This is a custom child theme for Salient
+Theme URI:   https://themeforest.net/item/salient-responsive-multipurpose-theme/4363266
+Author: ThemeNectar
+Author URI:  https://themeforest.net/user/themenectar
+Template: salient
+Version: 1.0
+*/
+
+#portfolio-extra img {
+    display: block;
+    object-fit: cover;
+    height: 300px;
+    width: 100%;
+}
+
+
+
+
+
