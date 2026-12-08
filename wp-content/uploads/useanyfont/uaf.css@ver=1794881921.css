@@ -1,0 +1,13 @@
+				@font-face {
+					font-family: 'open-sans';
+					src: url('2916Open-Sans.woff2') format('woff2'),
+						url('2916Open-Sans.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.open-sans{font-family: 'open-sans' !important;}
+
+						h1, h2, h3, h4, h5, h6, body, p, blockquote, li, a, #menu-footerone li span, #menu-navbar li a, #menu-navbar li span{
+					font-family: 'open-sans' !important;
+				}
+		
